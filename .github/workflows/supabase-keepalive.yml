@@ -21,5 +21,4 @@ jobs:
           curl --fail --show-error --silent \
             --max-time 30 \
             -H "apikey: $SUPABASE_KEY" \
-            
             "$SUPABASE_URL/rest/v1/"
